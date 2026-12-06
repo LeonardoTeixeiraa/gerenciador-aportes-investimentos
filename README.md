@@ -5,11 +5,11 @@ Aplicativo Android, desenvolvido em Kotlin, para registrar e acompanhar o fluxo 
 O aplicativo registra cada movimentação com um tipo de operação bem definido e calcula o aporte líquido do mês, considerando apenas o dinheiro que de fato entrou ou saiu da carteira.
 
 | Tipo de operação | Descrição |
-|---|---|---|
-| APORTE | Dinheiro novo, vindo da conta corrente
-| RESGATE | Dinheiro que saiu da carteira para a conta corrente
-| REALOCACAO | Dinheiro que mudou de lugar dentro da carteira
-| REINVESTIMENTO | Proventos reinvestidos na própria carteira
+|---|---|
+| APORTE | Dinheiro novo, vindo da conta corrente |
+| RESGATE | Dinheiro que saiu da carteira para a conta corrente |
+| REALOCACAO | Dinheiro que mudou de lugar dentro da carteira |
+| REINVESTIMENTO | Proventos reinvestidos na própria carteira |
 
 Aporte líquido = total de aportes - total de resgates
 

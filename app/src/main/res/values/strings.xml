@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">InvestiManager</string>
+
+    <string-array name="categorias">
+        <item>Selecione a categoria</item>
+        <item>Renda variável (Ações, FIIs)</item>
+        <item>Renda fixa / Tesouro</item>
+        <item>Reserva / liquidez diária</item>
+        <item>Outros</item>
+    </string-array>
+
+    <string-array name="meses">
+        <item>Jan</item>
+        <item>Fev</item>
+        <item>Mar</item>
+        <item>Abr</item>
+        <item>Mai</item>
+        <item>Jun</item>
+        <item>Jul</item>
+        <item>Ago</item>
+        <item>Set</item>
+        <item>Out</item>
+        <item>Nov</item>
+        <item>Dez</item>
+    </string-array>
+</resources>
